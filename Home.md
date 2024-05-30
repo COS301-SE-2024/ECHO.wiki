@@ -1,1 +1,7 @@
-Welcome to the ECHO wiki!
+# Project Wiki Home Page
+
+Welcome to the Project Wiki! This index will guide you through the various sections of our documentation.
+
+## Table of Contents
+
+1. [Commit Message Guidelines](#commit-message-guidelines)
