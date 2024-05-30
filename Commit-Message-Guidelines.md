@@ -1,4 +1,4 @@
-# Commit Message Guidelines
+## Commit Message Guidelines
 
 ### General Messages
 - 📄 Generic message :page_facing_up: 
