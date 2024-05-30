@@ -4,4 +4,4 @@ Welcome to the Project Wiki! This index will guide you through the various secti
 
 ## Table of Contents
 
-1. [Commit Message Guidelines](#commit-message-guidelines)
+1. [Commit Message Guidelines](#Commit-Message-Guidelines)
