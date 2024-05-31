@@ -2,6 +2,10 @@
 
 ### Package installation
 - Run ```npm install``` in the root directory.
+-IF you get dependency issues, install those dependencies and then run again.
+-e.g. if you get something like this error:
+```An unhandled exception occurred: Cannot find module @rollup/rollup-linux-x64-gnu. npm has a bug related to...```
+then run ```npm install @rollup/rollup-linux-x64-gnu```
 
 ### Running the Project
 #### Running the entire project
