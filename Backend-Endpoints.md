@@ -26,10 +26,10 @@
 - Endpoint: ```users/register``` -> ```http://localhost:3000/users/register```
 - Method Type: ```POST```
 - Parameters: 
-    - ```username: string```
     - ```email: string```
+    - ```username: string```
     - ```password: string```
 - Example Request:
     - URL: ```http://localhost:3000/users/register```
-    - Request body: ```{"username": "bob", "email":"bob@nowhere.com", "password":"thisisnotarealpassword"}```
+    - Request body: ```{"email":"bob@nowhere.com", "username": "bob", "password":"thisisnotarealpassword"}```
 
