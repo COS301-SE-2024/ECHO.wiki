@@ -6,3 +6,4 @@ Welcome to the Project Wiki! This index will guide you through the various secti
 
 1. [Commit Message Guidelines](Commit-Message-Guidelines)
 2. [Running the Project](Run-Guidelines)
+3. [Backend Endpoints](Backend-Endpoints)
