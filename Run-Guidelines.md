@@ -13,5 +13,6 @@
 - Run ```ng serve```
 
 #### Running Backend only
+- Ensure you have pasted the relevant .env file in the Backend directory.
 - Change directory to Backend: ```cd Backend```
 - Run ```nest start```
