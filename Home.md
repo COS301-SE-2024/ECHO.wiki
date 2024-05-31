@@ -5,3 +5,4 @@ Welcome to the Project Wiki! This index will guide you through the various secti
 ## Table of Contents
 
 1. [Commit Message Guidelines](Commit-Message-Guidelines)
+2. [Running the Project](Run-Guidelines)
