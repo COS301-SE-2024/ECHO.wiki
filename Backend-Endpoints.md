@@ -6,6 +6,7 @@
 ### Endpoints
 #### login
 - Endpoint: ```users/login``` -> ```http://localhost:3000/users/login```
+- Method Type: ```POST```
 - Parameters: 
     - ```username: string```
     - ```password: string```
