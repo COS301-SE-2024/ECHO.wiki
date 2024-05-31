@@ -3,6 +3,8 @@
 ### URL for requests
 - ```http://localhost:3000/```
 
+### Endpoints
+
 #### search (by username)
 - Endpoint: ```users/:username``` -> ```http://localhost:3000/users/:username```
 - Method Type: ```GET```
@@ -11,7 +13,6 @@
 - Example Request:
     - URL: ```http://localhost:3000/users/bob```
 
-### Endpoints
 #### login
 - Endpoint: ```users/login``` -> ```http://localhost:3000/users/login```
 - Method Type: ```POST```
