@@ -7,4 +7,4 @@ Welcome to the Project Wiki! This index will guide you through the various secti
 1. [Commit Message Guidelines](Commit-Message-Guidelines)
 2. [Running the Project](Run-Guidelines)
 3. [Backend Endpoints](Backend-Endpoints)
-4. [Using Prettier to Check Code Formatting)
+4. [Using Prettier to Check Code Formatting](Using Prettier to Check Code Formatting)
