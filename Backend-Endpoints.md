@@ -6,12 +6,12 @@
 ### Endpoints
 
 #### search (by username)
-- Endpoint: ```users/:username``` -> ```http://localhost:3000/users/:username```
+- Endpoint: ```users/find/:username``` -> ```http://localhost:3000/users/find/:username```
 - Method Type: ```GET```
 - Parameters: 
     - ```:username: string```
 - Example Request:
-    - URL: ```http://localhost:3000/users/bob```
+    - URL: ```http://localhost:3000/users/find/bob```
 
 #### login
 - Endpoint: ```users/login``` -> ```http://localhost:3000/users/login```
