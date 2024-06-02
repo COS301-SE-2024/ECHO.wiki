@@ -5,6 +5,7 @@
 - ❓ Ask a question :question: [HELP]:
 - 🔰 Tested it out! :beginner: [TEST]:
 - 🚧 Work in progress :construction: [NEED]:
+- 🔨 Linting [parser]:
 
 ### Improvements
 - 📐 Improve the format/structure of the code/files :triangular_ruler: [IMPROVE]:
