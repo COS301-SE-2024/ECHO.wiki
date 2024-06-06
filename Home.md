@@ -8,3 +8,4 @@ Welcome to the Project Wiki! This index will guide you through the various secti
 2. [Running the Project](Run-Guidelines)
 3. [Backend Endpoints](Backend-Endpoints)
 4. [Using Prettier to Check Code Formatting](Using-Prettier-to-Check-Code-Formatting)
+5. [Design Guidelines](Design-Guidelines)
