@@ -20,3 +20,6 @@ then run ```npm install @rollup/rollup-linux-x64-gnu```
 - Ensure you have pasted the relevant .env file in the Backend directory.
 - Change directory to Backend: ```cd Backend```
 - Run ```nest start```
+
+#### Having issues anywhere else?
+-When in doubt, npm install
