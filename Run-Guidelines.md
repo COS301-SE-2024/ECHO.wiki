@@ -16,6 +16,12 @@ then run ```npm install @rollup/rollup-linux-x64-gnu```
 - Change directory to Frontend: ```cd Frontend```
 - Run ```ng serve```
 
+#### Buidling and Running Frontend offline(PWA)
+- Change directory to Frontend: ```cd Frontend```
+- Build the application ```npm run build``` or ```ng build --configuration production```
+- serve ```http-server dist/frontend/browser``` or HTTP equivalent 
+- press F12 go to application and tick offline 
+
 #### Running Backend only
 - Ensure you have pasted the relevant .env file in the Backend directory.
 - Change directory to Backend: ```cd Backend```
