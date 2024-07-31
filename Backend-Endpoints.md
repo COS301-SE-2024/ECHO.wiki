@@ -1,11 +1,11 @@
-## Backend Endpoints
+# Backend Endpoints
 
-### URL for requests
+## URL for requests
 - ```http://localhost:3000/```
 
-### Endpoints
+## Endpoints
 
-#### search (by username)
+### search (by username)
 - Endpoint: ```users/find/:username``` -> ```http://localhost:3000/users/find/:username```
 - Method Type: ```GET```
 - Parameters: 
