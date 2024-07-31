@@ -1,13 +1,13 @@
 **Note that an access token and refresh token must be provided as parameters to all calls to the API. These can be obtained when logging in or registering; and are returned by the previously mentioned endpoints**
 
-## URL for requests
+# URL for requests
 - ```http://localhost:3000/```
 
-## Endpoints
+# Endpoints
 
-### Auth endpoints
+## Auth endpoints
 
-#### token
+### token
 - Endpoint: ```auth/token``` -> ```http://localhost:3000/auth/token```
 - Method Type: ```POST```
 - Body Parameters: 
