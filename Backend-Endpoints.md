@@ -7,6 +7,20 @@
 
 ### Auth endpoints
 
+#### token
+- Endpoint: ```auth/token``` -> ```http://localhost:3000/auth/token```
+- Method Type: ```POST```
+- Body Parameters: 
+    - ```accessToken: string```
+      > required
+    - ```refreshToken: string```
+      > required
+    - ```providerToken: string```
+    - ```providerRefreshToken: string```
+- Example Request:
+    - URL: ```http://localhost:3000/auth/token```
+    - Body: ```{"accessToken":"randomAccessToken", "refreshToken":"randomRefreshToken", "providerToken":"spotify", "providerRefreshToken":"refreshSpotify"}```
+
 #### search (by username)
 - Endpoint: ```users/find/:username``` -> ```http://localhost:3000/users/find/:username```
 - Method Type: ```GET```
