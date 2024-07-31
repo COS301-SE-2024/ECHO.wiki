@@ -1,11 +1,13 @@
-# Backend Endpoints
+**Note that an access token and refresh token must be provided as parameters to all calls to the API. These can be obtained when logging in or registering; and are returned by the previously mentioned endpoints**
 
 ## URL for requests
 - ```http://localhost:3000/```
 
 ## Endpoints
 
-### search (by username)
+### Auth endpoints
+
+#### search (by username)
 - Endpoint: ```users/find/:username``` -> ```http://localhost:3000/users/find/:username```
 - Method Type: ```GET```
 - Parameters: 
