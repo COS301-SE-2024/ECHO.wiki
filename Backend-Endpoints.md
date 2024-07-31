@@ -20,6 +20,7 @@
 - Example Request:
     - URL: ```http://localhost:3000/auth/token```
     - Body: ```{"accessToken":"randomAccessToken", "refreshToken":"randomRefreshToken", "providerToken":"spotify", "providerRefreshToken":"refreshSpotify"}```
+___
 
 #### search (by username)
 - Endpoint: ```users/find/:username``` -> ```http://localhost:3000/users/find/:username```
