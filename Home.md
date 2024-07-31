@@ -9,4 +9,5 @@ Welcome to the Project Wiki! This index will guide you through the various secti
 3. [Backend Endpoints](Backend-Endpoints)
 4. [Using Prettier to Check Code Formatting](Using-Prettier-to-Check-Code-Formatting)
 5. [Design Guidelines](Design-Guidelines)
-6. [FAQ](Frequently-Asked-Questions)
+6. [Technical Installation Manual](Technical-Installation-Manual)
+7. [FAQ](Frequently-Asked-Questions)
