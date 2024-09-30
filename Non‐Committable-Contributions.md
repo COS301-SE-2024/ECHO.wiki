@@ -1,5 +1,3 @@
-# Non-Committable Contributions
-
 Due to the inability to commit some of our work to GitHub, attached is a list of non-committable contributions of each member. 
 
 ## Zion van Wyk
